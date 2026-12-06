@@ -17,6 +17,7 @@ qt_add_qml_module(appZ1
     QML_FILES qml/Main.qml
     qml/pages/SettingsPage.qml
     qml/styles/Theme.qml
+    qml/components/Sidebar.qml
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.
